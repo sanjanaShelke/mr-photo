@@ -1,0 +1,24 @@
+MR. PHOTO - ANDROID APK BUILD
+
+This ZIP is the Flutter source arranged into a standard Flutter project layout.
+It does not contain a prebuilt APK or generated Android Gradle wrapper because Flutter SDK is required to generate/build those files.
+
+1. Install Flutter SDK for Windows: https://docs.flutter.dev/get-started/install/windows/mobile
+2. Install Android Studio and the Android SDK. In Android Studio > Plugins, install the Flutter plugin (Dart is installed with it).
+3. Extract this ZIP to a simple folder, e.g. C:\MrPhoto.
+4. Open Command Prompt in that folder.
+5. Run:
+   flutter doctor
+   flutter create . --platforms=android
+   flutter pub get
+6. Open the folder in Android Studio, wait for indexing, then choose Build > Flutter > Build APK (or run below in terminal):
+   flutter build apk --release
+7. APK output:
+   build\app\outputs\flutter-apk\app-release.apk
+
+IMPORTANT BACKEND NOTE:
+The app uses Supabase. Without the Supabase project URL and public anon key, the app opens but cloud login/account features remain disabled. To configure them, build with:
+flutter build apk --release --dart-define=SUPABASE_URL=https://YOUR_PROJECT.supabase.co --dart-define=SUPABASE_ANON_KEY=YOUR_PUBLIC_ANON_KEY
+Use only your Supabase project's public anon key, never a service_role/secret key.
+
+If flutter create . asks to overwrite a file, do not overwrite lib/main.dart or pubspec.yaml. The command normally creates the missing platform folders while retaining existing source.

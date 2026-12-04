@@ -1,0 +1,24 @@
+name: mr_photo
+description: Mr. Photo cross-platform photography app foundation
+publish_to: 'none'
+version: 1.1.0+11
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.8.0
+  dio: ^5.7.0
+  path_provider: ^2.1.5
+  open_filex: ^4.6.0
+  camera: ^0.11.0+2
+  file_picker: ^8.1.7
+  google_mlkit_face_detection: ^0.13.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
+
